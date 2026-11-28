@@ -6,6 +6,7 @@ struct ContentView: View {
         Text("Hello, world!")
             .padding()
         Text("JPPS")
+        Text("Test Git")
     }
 }
 
